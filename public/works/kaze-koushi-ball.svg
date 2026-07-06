@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <rect width="800" height="1000" fill="#fbfbf9"/>
+  <rect x="24" y="24" width="752" height="952" fill="none" stroke="#e6e4de" stroke-width="2"/>
+  <defs>
+    <clipPath id="ball"><circle cx="400" cy="500" r="250"/></clipPath>
+  </defs>
+  <g clip-path="url(#ball)">
+    <rect x="150" y="250" width="500" height="500" fill="#fbfbf9"/>
+    <g stroke="#1a1a1a" stroke-width="6">
+      <line x1="150" y1="330" x2="650" y2="330"/>
+      <line x1="150" y1="410" x2="650" y2="410"/>
+      <line x1="150" y1="490" x2="650" y2="490"/>
+      <line x1="150" y1="570" x2="650" y2="570"/>
+      <line x1="150" y1="650" x2="650" y2="650"/>
+      <line x1="230" y1="250" x2="230" y2="750"/>
+      <line x1="310" y1="250" x2="310" y2="750"/>
+      <line x1="390" y1="250" x2="390" y2="750"/>
+      <line x1="470" y1="250" x2="470" y2="750"/>
+      <line x1="550" y1="250" x2="550" y2="750"/>
+    </g>
+    <circle cx="400" cy="500" r="70" fill="#b3372c"/>
+  </g>
+  <circle cx="400" cy="500" r="250" fill="none" stroke="#1a1a1a" stroke-width="4"/>
+</svg>

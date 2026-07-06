@@ -1,0 +1,18 @@
+[
+  {
+    "id": "kaze",
+    "name": "風",
+    "school": "多摩美術大学",
+    "department": "統合デザイン学科",
+    "year": "1年",
+    "medium": "アクリルガッシュ",
+    "bio": "多摩美術大学 統合デザイン学科の1年。身のまわりの何気ない情景や、記憶のなかにある風景を、アクリルガッシュのやわらかな不透明さで描きとめる。子どものらくがきのような自由さと、静かな余白を大切にしている。",
+    "suzuriUrl": "https://suzuri.jp/jungburg",
+    "works": [
+      "/works/kaze-sekurabe.svg",
+      "/works/kaze-koushi-ball.svg"
+    ],
+    "thumbnail": "/works/kaze-thumb.svg",
+    "order": 1
+  }
+]

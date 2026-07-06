@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <rect width="800" height="1000" fill="#fbfbf9"/>
+  <rect x="24" y="24" width="752" height="952" fill="none" stroke="#e6e4de" stroke-width="2"/>
+  <!-- three figures of different heights, "背比べ" -->
+  <line x1="150" y1="760" x2="650" y2="760" stroke="#1a1a1a" stroke-width="3"/>
+  <rect x="210" y="470" width="90" height="290" rx="45" fill="#1a1a1a"/>
+  <rect x="360" y="360" width="90" height="400" rx="45" fill="#b3372c"/>
+  <rect x="510" y="540" width="90" height="220" rx="45" fill="#1a1a1a"/>
+  <circle cx="255" cy="430" r="34" fill="#1a1a1a"/>
+  <circle cx="405" cy="320" r="34" fill="#b3372c"/>
+  <circle cx="555" cy="500" r="34" fill="#1a1a1a"/>
+</svg>
